@@ -200,3 +200,33 @@
 @keyframes bottle-rise { from { transform: rotate(calc(var(--r, 0deg) * 2.2)) translateY(70%); opacity: 0; } to { transform: rotate(var(--r, 0deg)); opacity: 1; } }
 
 .stage-name::before { content: attr(data-word); }
+
+/* Mobile : la parade devient un carrousel horizontal. On glisse à gauche pour voir les flacons,
+   on continue vers le bas pour poursuivre la visite. L'affichage ordinateur n'est pas concerné. */
+.parade-hint, .parade-pager { display: none; }
+@media (max-width: 899px) {
+  .parade-intro { padding-bottom: var(--space-l); }
+  .parade-hint { display: flex; align-items: center; gap: 0.6rem; margin-top: var(--space-m); font-weight: 750; color: var(--caramel); }
+  .parade-hint::after { content: ""; width: 34px; height: 2px; background: currentColor; animation: hint-swipe 1.6s var(--ease-out) infinite; }
+  .parade:not(.is-staged) .parade-list {
+    display: flex; gap: 14px; overflow-x: auto; overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter);
+    padding: 0 var(--gutter) 6px; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  }
+  .parade:not(.is-staged) .parade-list::-webkit-scrollbar { display: none; }
+  .parade:not(.is-staged) .parade-item {
+    flex: 0 0 min(78vw, 340px); scroll-snap-align: start; min-height: 0; height: min(64svh, 540px);
+    padding: 1.6rem 1.2rem 1.4rem; border-radius: 30px; gap: 0.8rem; align-content: center;
+  }
+  .parade:not(.is-staged) .parade-bottle { width: auto; }
+  .parade:not(.is-staged) .parade-bottle img { height: min(34svh, 290px); width: auto; margin: 0 auto; }
+  .parade:not(.is-staged) .parade-copy { gap: 0.35rem; }
+  .parade:not(.is-staged) .parade-copy h3 { font-size: var(--step-2); }
+  .parade:not(.is-staged) .parade-copy .tag { font-size: 1rem; }
+  .parade:not(.is-staged) .parade-copy .btn { min-height: 44px; padding: 0.55rem 1.1rem; font-size: 0.95rem; }
+  .parade-pager { display: flex; justify-content: center; gap: 8px; padding: 1.1rem 0 var(--space-xl); }
+  .parade-pager span { width: 9px; height: 9px; border-radius: 99px; background: rgb(255 239 210 / 0.3); transition: width 0.3s var(--ease-out), background-color 0.3s; }
+  .parade-pager span.is-on { width: 26px; background: var(--beurre); }
+}
+@keyframes hint-swipe { 0% { transform: translateX(0); opacity: 1; } 70% { transform: translateX(16px); opacity: 0.2; } 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .parade-hint::after { animation: none; } }

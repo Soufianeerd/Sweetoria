@@ -125,6 +125,22 @@ function renderInspirations() {
   }).join('');
 }
 
+/* Mobile : indicateur de position du carrousel horizontal */
+function initSwipePager() {
+  const list = document.querySelector('.parade-list');
+  const pager = document.querySelector('.parade-pager');
+  const items = [...list.children];
+  pager.innerHTML = items.map(() => '<span></span>').join('');
+  const dots = [...pager.children];
+  const update = () => {
+    const w = items[0].getBoundingClientRect().width + 14;
+    const i = Math.min(items.length - 1, Math.round(list.scrollLeft / w));
+    dots.forEach((d, k) => d.classList.toggle('is-on', k === i));
+  };
+  list.addEventListener('scroll', update, { passive: true });
+  update();
+}
+
 function heroParallax() {
   gsap.to('.hero-bottles', { yPercent: 14, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
   gsap.to('.hero-copy', { yPercent: -10, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
@@ -142,6 +158,7 @@ export default async function initHome() {
     heroParallax();
     stageParade(items);
   }
+  else initSwipePager();
   mq.addEventListener('change', () => location.reload());
   document.querySelectorAll('.parade-item').forEach((el, i) => applyFlavor(el, items[i].p));
 }

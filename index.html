@@ -42,10 +42,12 @@
       <div class="wrap parade-intro">
         <h2 id="parade-title" class="reveal">La parade des saveurs</h2>
         <p class="lede reveal">Sept nappages défilent au rythme de votre scroll, chacun avec sa couleur, son flacon et un dessert pour le mettre en scène.</p>
+        <p class="parade-hint reveal">Glissez pour voir les saveurs</p>
       </div>
       <div class="parade-track">
         <div class="parade-stage">
-          <ol class="parade-list"></ol>
+          <ol class="parade-list" aria-label="Saveurs, faites glisser horizontalement"></ol>
+          <div class="parade-pager" aria-hidden="true"></div>
           <nav class="parade-wheel" aria-label="Roulette des saveurs"><div class="wheel-disc"></div></nav>
           <a class="btn btn--small btn--cream parade-skip" href="#gammes">Passer la parade</a>
         </div>
