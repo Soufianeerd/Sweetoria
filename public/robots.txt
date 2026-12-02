@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Ajouter « Sitemap: https://<domaine>/sitemap.xml » quand l'URL de production sera connue.
