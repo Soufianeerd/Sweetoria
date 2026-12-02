@@ -25,6 +25,9 @@ Le catalogue n'est **pas exhaustif** : d'autres visuels et références arrivero
 ## Textes rédigés pour la maquette
 Les accroches de la parade (hors celles fournies dans le brief), les textes de gammes, les inspirations et la FAQ sont des propositions éditoriales. Ils ne contiennent aucune donnée chiffrée ni promesse non sourcée. Les sous-titres de saveur (« Subtile et raffinée »…) reprennent les étiquettes.
 
+## Suggestions d'utilisation
+`src/data/recipes.json` associe chaque photo de dessert à un nappage (et éventuellement un topping). Le champ `parade` (1 à n) place la recette dans la parade de l'accueil, dans cet ordre ; `base` relie l'inspiration au Lab ; `card` force la couleur de la carte.
+
 ## Règles d'écriture
 Phrases courtes, verbes d'action, vouvoiement. Pas de capitales espacées. Les boutons disent ce qu'ils font (« Ajouter à ma sélection », « Demander nos tarifs professionnels »).
 

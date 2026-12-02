@@ -3,7 +3,7 @@
 ## Idée directrice : « tout est nappé »
 Le geste de la marque est la sauce qui coule. Chaque section se raccorde à la précédente par un **bord nappé** (vague + gouttes, généré en SVG par `drips.js`, couleur de la section du dessus). C'est la seule audace répétée ; le reste reste sobre.
 
-L'autre moment fort est la **parade des saveurs** : sur grand écran, la scène reste fixe pendant le scroll, le fond prend la couleur de la saveur, son nom géant passe derrière le flacon, le flacon entre, sort et laisse place au suivant.
+L'autre moment fort est la **parade des saveurs** : sur grand écran, la scène reste fixe pendant le scroll et se divise en trois volets. À gauche, une roulette coupée en deux par le bord de l'écran tourne d'une saveur à l'autre ; au centre, le flacon ; à droite, la photo d'un dessert nappé de cette saveur. Le fond prend la couleur de la saveur. Sur mobile, la roulette disparaît : le flacon se détache sur la photo du dessert floutée.
 
 ## Couleurs
 | Jeton | Valeur | Rôle |
@@ -34,8 +34,8 @@ L'autre moment fort est la **parade des saveurs** : sur grand écran, la scène 
 - Révélations au scroll via IntersectionObserver, bord nappé qui « coule » à l'apparition.
 - `prefers-reduced-motion` : animations coupées, parade affichée en défilement vertical simple.
 
-## Illustrations
-Les desserts du Lab et des inspirations sont des illustrations vectorielles originales (`illustrations.js`), présentées comme suggestions non contractuelles. Aucune fausse photo.
+## Photos et illustrations
+La parade, les inspirations et l'accès au Lab utilisent les photos de desserts transmises (`public/images/desserts/`, détourées), présentées comme suggestions non contractuelles. Seul le Sweetoria Lab garde des illustrations vectorielles (`illustrations.js`), parce qu'il compose en direct n'importe quelle combinaison base + nappage + topping.
 
 ## Interdits
 Template générique, dégradés violet-bleu, glassmorphism systématique, icônes partout, textes minuscules, faux témoignages, prix inventés.
