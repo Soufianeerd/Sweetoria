@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <!-- @include head -->
+  <title>Sweetoria Lab et calculateur de consommation | Sweetoria</title>
+  <meta name="description" content="Composez un dessert avec une base, un nappage et un topping Sweetoria, puis estimez votre consommation quotidienne et mensuelle de nappage.">
+  <meta property="og:title" content="Sweetoria Lab : composez votre dessert">
+  <meta property="og:description" content="Une base, un nappage, un topping. Et un calculateur pour estimer vos besoins en flacons et en seaux.">
+  <script type="module" src="/src/scripts/main.js"></script>
+</head>
+<body data-page="lab" style="--footer-drip:var(--beurre)">
+  <!-- @include header -->
+  <main id="main" tabindex="-1">
+    <section class="lab" id="lab" aria-labelledby="lab-h1">
+      <div class="wrap">
+        <h1 id="lab-h1">Sweetoria Lab</h1>
+        <p class="lede" style="margin-top:var(--space-m)">Composez votre dessert en trois choix. L’aperçu se met à jour à chaque clic.</p>
+        <div class="lab-grid">
+          <div class="lab-panel">
+            <ol class="lab-steps" aria-label="Étapes">
+              <li>Base</li><li>Nappage</li><li>Topping</li><li>Création</li>
+            </ol>
+            <h2 id="lab-step-title" tabindex="-1">Choisissez une base</h2>
+            <p id="lab-step-text"></p>
+            <div class="option-grid" role="group" aria-labelledby="lab-step-title"></div>
+            <div class="lab-nav">
+              <button class="btn btn--ghost" type="button" data-lab-back>Étape précédente</button>
+              <button class="btn" type="button" data-lab-next disabled>Étape suivante</button>
+            </div>
+            <div class="lab-nav" data-lab-final hidden>
+              <button class="btn" type="button" data-lab-add>Ajouter ces produits à ma sélection</button>
+              <button class="btn btn--ghost" type="button" data-lab-share>Copier le lien de ma création</button>
+              <button class="btn btn--ghost" type="button" data-lab-restart>Recommencer</button>
+            </div>
+          </div>
+          <div class="lab-result" aria-live="polite">
+            <h2 id="lab-result-title">Aperçu en direct</h2>
+            <div class="lab-art"></div>
+            <ul class="recipe-list" aria-label="Produits Sweetoria utilisés"></ul>
+            <p class="caption">Illustration de suggestion de présentation : ce n’est pas une photographie du résultat.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section calc drip-reveal" id="calculateur" data-drip="23" data-drip-color="var(--pistache)" aria-labelledby="calc-title">
+      <div class="wrap calc-grid">
+        <div>
+          <h2 id="calc-title" style="font-size:var(--step-4)">Combien de nappage par mois&nbsp;?</h2>
+          <p class="lede" style="margin-block:var(--space-m) var(--space-l)">Renseignez votre activité : le calcul se fait instantanément, sans envoi de données.</p>
+          <form class="calc-form" id="calc" novalidate>
+            <div class="field">
+              <label for="c-desserts">Desserts nappés par jour</label>
+              <input class="input" id="c-desserts" type="number" inputmode="numeric" min="1" max="5000" value="80" aria-describedby="c-desserts-err">
+              <span class="field-error" id="c-desserts-err"></span>
+            </div>
+            <div class="field">
+              <label for="c-grams">Nappage par dessert (g)</label>
+              <input class="input" id="c-grams" type="number" inputmode="decimal" min="1" max="500" value="20" aria-describedby="c-grams-hint c-grams-err">
+              <small id="c-grams-hint">Ajustez selon votre dosage habituel.</small>
+              <span class="field-error" id="c-grams-err"></span>
+            </div>
+            <div class="field">
+              <label for="c-days">Jours d’activité par mois</label>
+              <input class="input" id="c-days" type="number" inputmode="numeric" min="1" max="31" value="26" aria-describedby="c-days-err">
+              <span class="field-error" id="c-days-err"></span>
+            </div>
+            <div class="field">
+              <label for="c-format">Format souhaité</label>
+              <select class="select" id="c-format"></select>
+            </div>
+          </form>
+        </div>
+        <div class="calc-out" aria-live="polite">
+          <dl>
+            <div><dt>Consommation quotidienne</dt><dd id="r-daily">–</dd></div>
+            <div><dt>Consommation mensuelle</dt><dd id="r-monthly">–</dd></div>
+            <div><dt>Conditionnements nécessaires par mois</dt><dd id="r-units">–</dd></div>
+          </dl>
+          <div class="unit-row" aria-hidden="true"></div>
+          <p class="visually-hidden" id="calc-summary"></p>
+          <p class="caption">Estimation indicative, arrondie au conditionnement supérieur. Les tarifs sont communiqués sur demande.</p>
+          <a class="btn btn--cream" data-quote href="mailto:contact@mysweetoria.com">Demander nos tarifs professionnels</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- @include footer -->
+</body>
+</html>

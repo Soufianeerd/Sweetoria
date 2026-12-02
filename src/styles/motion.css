@@ -1,0 +1,25 @@
+/* Révélations : uniquement si JS actif et mouvement autorisé */
+.js .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.8s var(--ease-out), transform 0.9s var(--ease-out); }
+.js .reveal.is-in { opacity: 1; transform: none; }
+.js .drip-reveal .drip { clip-path: inset(0 0 100% 0); transition: clip-path 1.4s var(--ease-out); }
+.js .drip-reveal.is-in .drip { clip-path: inset(0 0 0 0); }
+
+@keyframes float { 0%, 100% { transform: rotate(var(--r, 0deg)) translateY(0); } 50% { transform: rotate(var(--r, 0deg)) translateY(-10px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  .js .reveal { opacity: 1; transform: none; }
+  .js .drip-reveal .drip { clip-path: none; }
+  .drizzle { stroke-dashoffset: 0 !important; }
+}
+
+/* Impression : fiche lisible, sans chrome */
+@media print {
+  .site-header, .float-dock, .scroll-progress, .mobile-menu, .scroll-cue, .drip, .carousel-nav, .btn, .chips, .search, .parade-dots, .parade-skip, .toast, .copy-btn { display: none !important; }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  .hero, .parade-item, .explorer, .lab, .pro-hero, .pro-band, .contact, .audiences, .site-footer { background: #fff !important; color: #000 !important; min-height: 0 !important; }
+  .parade.is-staged .parade-track { height: auto; }
+  .section { padding-block: 1.2rem; }
+  a[href^="mailto:"]::after { content: " (" attr(href) ")"; font-size: 0.85em; }
+  .hero-bottles, .parade-name, .stage-name { display: none; }
+}

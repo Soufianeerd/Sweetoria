@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <!-- @include head -->
+  <title>Nos saveurs : nappages, fourrages et ingrédients | Sweetoria</title>
+  <meta name="description" content="Explorez les références Sweetoria : 14 nappages, 8 fourrages thermostables, toppings, fruits secs, pâtes 100 % et chocolat. Filtres, recherche, vue 360° et formats confirmés.">
+  <meta property="og:title" content="Les saveurs Sweetoria">
+  <meta property="og:description" content="Nappages, fourrages, toppings et ingrédients : explorez la gamme et préparez votre demande de tarifs.">
+  <script type="module" src="/src/scripts/main.js"></script>
+</head>
+<body data-page="saveurs" style="--footer-drip:var(--beurre)">
+  <!-- @include header -->
+  <main id="main" tabindex="-1">
+    <section class="explorer" aria-labelledby="explorer-title">
+      <div class="wrap">
+        <div class="explorer-top">
+          <h1 id="explorer-title">Toutes les saveurs, flacon par flacon</h1>
+          <div class="search" role="search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <label class="visually-hidden" for="search">Rechercher une saveur ou un produit</label>
+            <input class="input" id="search" type="search" placeholder="Pistache, seau, cuisson…" autocomplete="off" aria-describedby="result-count">
+          </div>
+        </div>
+        <div class="chips" role="group" aria-label="Filtrer par famille de saveurs">
+          <button type="button" class="chip" data-group="all" aria-pressed="true">Toutes les saveurs</button>
+          <button type="button" class="chip" data-group="chocolatees" aria-pressed="false">Chocolatées</button>
+          <button type="button" class="chip" data-group="fruitees" aria-pressed="false">Fruitées</button>
+          <button type="button" class="chip" data-group="gourmandes" aria-pressed="false">Gourmandes</button>
+          <button type="button" class="chip" data-group="fruits-secs" aria-pressed="false">Fruits secs</button>
+          <button type="button" class="chip" data-group="autres" aria-pressed="false">Autres saveurs</button>
+        </div>
+        <p class="result-count" id="result-count" aria-live="polite" style="margin-top:1rem">34 références</p>
+
+        <div class="no-result" hidden>
+          <p class="lede">Aucune référence ne correspond à cette recherche.</p>
+          <button class="btn" type="button" data-clear-search>Afficher toutes les saveurs</button>
+        </div>
+
+        <div class="explorer-stage" aria-live="polite">
+          <div class="stage-visual"><p class="stage-name" aria-hidden="true" data-word="Pistache"></p><img src="/images/products/pistache.webp" srcset="/images/products/pistache-sm.webp 272w, /images/products/pistache.webp 600w" sizes="(min-width: 960px) 260px, 180px" alt="Flacon Sweetoria Pistache" width="600" height="1400" fetchpriority="high"></div>
+          <div class="stage-info"></div>
+        </div>
+
+        <div class="carousel-wrap">
+          <h2 class="visually-hidden">Choisir une référence</h2>
+          <ul class="carousel" aria-label="Références"></ul>
+          <div class="carousel-nav">
+            <button class="icon-btn" type="button" data-prev aria-label="Référence précédente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+            <button class="icon-btn" type="button" data-next aria-label="Référence suivante"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section catalog" aria-labelledby="catalog-title">
+      <div class="wrap">
+        <div class="section-head section-head--split">
+          <h2 id="catalog-title">Le catalogue complet</h2>
+          <p class="lede">Toutes les références confirmées par le catalogue professionnel, rangées par gamme. Le catalogue évolue : de nouvelles saveurs arrivent régulièrement.</p>
+        </div>
+        <div class="catalog-list"></div>
+        <div class="btn-row" style="margin-top:var(--space-l)">
+          <a class="btn" href="/documents/catalogue-sweetoria.pdf" download>Télécharger le catalogue PDF</a>
+          <a class="btn btn--ghost" href="/documents/catalogue-sweetoria.pdf" target="_blank" rel="noopener">Consulter le catalogue en ligne</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- @include footer -->
+</body>
+</html>

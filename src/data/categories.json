@@ -1,0 +1,111 @@
+{
+ "families": [
+  {
+   "id": "nappages",
+   "name": "Nappages",
+   "short": "Nappages",
+   "lede": "Des sauces nappantes en flacons souples et en seaux, pour finir crêpes, gaufres, glaces et desserts à l’assiette.",
+   "formats": [
+    "Flacon souple 320 g",
+    "Flacon souple 600 g",
+    "Flacon souple 900 g",
+    "Seau 3 kg",
+    "Seau 5 kg",
+    "Seau 10 kg",
+    "Seau 20 kg"
+   ],
+   "image": "/images/ingredients/seaux.webp",
+   "usage": "Finition, décor, service minute",
+   "cta": "Voir les nappages"
+  },
+  {
+   "id": "fourrages",
+   "name": "Fourrages",
+   "short": "Fourrages",
+   "lede": "Des fourrages thermostables, adaptés à la cuisson : ils tiennent au four dans les viennoiseries, beignets et gâteaux garnis.",
+   "formats": [
+    "Seau 3 kg",
+    "Seau 6 kg"
+   ],
+   "image": "/images/ingredients/fourrage-bol.webp",
+   "usage": "Garnissage avant ou après cuisson",
+   "cta": "Voir les fourrages"
+  },
+  {
+   "id": "toppings",
+   "name": "Toppings",
+   "short": "Toppings",
+   "lede": "Des éclats calibrés de 2 à 4 mm pour apporter du croquant sur une glace, un latte ou un bubble waffle.",
+   "formats": [
+    "Sachet 1 kg",
+    "Pot 450 g"
+   ],
+   "image": "/images/ingredients/toppings.webp",
+   "usage": "Croquant, décor, texture",
+   "cta": "Voir les toppings"
+  },
+  {
+   "id": "fruits-secs",
+   "name": "Fruits secs et farine",
+   "short": "Fruits secs",
+   "lede": "Des fruits secs entiers et une farine de pistache pour les pâtissiers qui travaillent la matière brute.",
+   "formats": [
+    "Sachet 1 kg"
+   ],
+   "image": "/images/ingredients/fruits-secs.webp",
+   "usage": "Pâtisserie, financiers, pralinés maison",
+   "cta": "Voir les fruits secs"
+  },
+  {
+   "id": "pates",
+   "name": "Pâtes 100 %",
+   "short": "Pâtes 100 %",
+   "lede": "Des pâtes pures, sans autre ingrédient que le fruit sec, pour parfumer crèmes, glaces et ganaches.",
+   "formats": [
+    "Seau 3 kg"
+   ],
+   "image": "/images/ingredients/pates.webp",
+   "usage": "Crèmes, glaces, ganaches",
+   "cta": "Voir les pâtes"
+  },
+  {
+   "id": "chocolat",
+   "name": "Chocolat",
+   "short": "Chocolat",
+   "lede": "Des bâtons pour les pains au chocolat et des pépites d’origine Ghana pour les cookies et les muffins.",
+   "formats": [
+    "Carton 1,5 kg (bâtons)",
+    "Sachet 5 kg (pépites)"
+   ],
+   "image": "/images/ingredients/pepites.webp",
+   "usage": "Viennoiserie, biscuiterie",
+   "cta": "Voir le chocolat"
+  }
+ ],
+ "groups": [
+  {
+   "id": "all",
+   "label": "Toutes les saveurs"
+  },
+  {
+   "id": "chocolatees",
+   "label": "Chocolatées"
+  },
+  {
+   "id": "fruitees",
+   "label": "Fruitées"
+  },
+  {
+   "id": "gourmandes",
+   "label": "Gourmandes"
+  },
+  {
+   "id": "fruits-secs",
+   "label": "Fruits secs"
+  },
+  {
+   "id": "autres",
+   "label": "Autres saveurs"
+  }
+ ]
+}

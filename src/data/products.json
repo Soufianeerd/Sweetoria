@@ -1,0 +1,620 @@
+{
+ "updated": "2026-12-02",
+ "source": "Catalogue professionnel Sweetoria (PDF) et visuels transmis par Sweetoria",
+ "products": [
+  {
+   "id": "pistache",
+   "family": "nappages",
+   "name": "Pistache",
+   "tagline": "Subtile et raffinée",
+   "line": "Le caractère d’une saveur raffinée.",
+   "group": "fruits-secs",
+   "colors": {
+    "bg": "#8A9445",
+    "deep": "#3F4716",
+    "ink": "#24100A",
+    "accent": "#E9D98A"
+   },
+   "image": "/images/products/pistache.webp",
+   "imageSmall": "/images/products/pistache-sm.webp",
+   "spinFrames": 0,
+   "status": "catalogue"
+  },
+  {
+   "id": "caramel-beurre-sale",
+   "family": "nappages",
+   "name": "Caramel au beurre salé au sel de Guérande",
+   "tagline": "Beurre salé au sel de Guérande",
+   "line": "Toute la gourmandise d’un équilibre sucré-salé.",
+   "group": "gourmandes",
+   "colors": {
+    "bg": "#B8743A",
+    "deep": "#5A2C10",
+    "ink": "#24100A",
+    "accent": "#F4D7A1"
+   },
+   "image": "/images/products/caramel-beurre-sale-gamme.webp",
+   "imageSmall": "/images/products/caramel-beurre-sale-gamme.webp",
+   "spinFrames": 0,
+   "status": "catalogue",
+   "imageKind": "gamme"
+  },
+  {
+   "id": "chocolat",
+   "family": "nappages",
+   "name": "Chocolat",
+   "tagline": "Intense et fondant",
+   "line": "Intensément gourmand.",
+   "group": "chocolatees",
+   "colors": {
+    "bg": "#3B2017",
+    "deep": "#1C0D08",
+    "ink": "#FFF3DD",
+    "accent": "#C58A37"
+   },
+   "image": "/images/products/chocolat.webp",
+   "imageSmall": "/images/products/chocolat-sm.webp",
+   "spinFrames": 8,
+   "status": "catalogue"
+  },
+  {
+   "id": "framboise",
+   "family": "nappages",
+   "name": "Framboise",
+   "tagline": "Délicieusement fruitée",
+   "line": "Une touche fruitée qui fait la différence.",
+   "group": "fruitees",
+   "colors": {
+    "bg": "#B52646",
+    "deep": "#5E0F22",
+    "ink": "#FFF3DD",
+    "accent": "#FFC2CF"
+   },
+   "image": "/images/products/framboise.webp",
+   "imageSmall": "/images/products/framboise-sm.webp",
+   "spinFrames": 0,
+   "status": "catalogue"
+  },
+  {
+   "id": "mangue",
+   "family": "nappages",
+   "name": "Mangue",
+   "tagline": "Exotique et onctueuse",
+   "line": "Une invitation à l’exotisme.",
+   "group": "fruitees",
+   "colors": {
+    "bg": "#FFB526",
+    "deep": "#B35E00",
+    "ink": "#24100A",
+    "accent": "#FFE6A3"
+   },
+   "image": "/images/products/mangue.webp",
+   "imageSmall": "/images/products/mangue-sm.webp",
+   "spinFrames": 0,
+   "status": "catalogue"
+  },
+  {
+   "id": "caramel",
+   "family": "nappages",
+   "name": "Caramel nature",
+   "tagline": "Onctueux et doré",
+   "line": "Le doré qui nappe tout, de la crêpe au latte.",
+   "group": "gourmandes",
+   "colors": {
+    "bg": "#C58A37",
+    "deep": "#6B3A12",
+    "ink": "#24100A",
+    "accent": "#FBE1B0"
+   },
+   "image": "/images/products/caramel.webp",
+   "imageSmall": "/images/products/caramel-sm.webp",
+   "spinFrames": 8,
+   "status": "catalogue"
+  },
+  {
+   "id": "chocolat-noisette",
+   "family": "nappages",
+   "name": "Chocolat-noisette",
+   "tagline": "Ultra gourmand",
+   "line": "Le duo que tout le monde reconnaît à la première cuillère.",
+   "group": "chocolatees",
+   "colors": {
+    "bg": "#7A3F2C",
+    "deep": "#3A1A10",
+    "ink": "#FFF3DD",
+    "accent": "#E8B98E"
+   },
+   "image": "/images/products/chocolat-noisette.webp",
+   "imageSmall": "/images/products/chocolat-noisette-sm.webp",
+   "spinFrames": 0,
+   "status": "catalogue"
+  },
+  {
+   "id": "fraise",
+   "family": "nappages",
+   "name": "Fraise",
+   "tagline": "Gourmande et parfumée",
+   "line": "La fraise des goûters, en version professionnelle.",
+   "group": "fruitees",
+   "colors": {
+    "bg": "#C9242F",
+    "deep": "#650B13",
+    "ink": "#FFF3DD",
+    "accent": "#FFC9C2"
+   },
+   "image": "/images/products/fraise.webp",
+   "imageSmall": "/images/products/fraise-sm.webp",
+   "spinFrames": 8,
+   "status": "catalogue"
+  },
+  {
+   "id": "matcha",
+   "family": "nappages",
+   "name": "Matcha",
+   "tagline": "Intense et végétal",
+   "line": "Un vert franc pour les cartes qui osent.",
+   "group": "autres",
+   "colors": {
+    "bg": "#5E6B1E",
+    "deep": "#2B320A",
+    "ink": "#FFF3DD",
+    "accent": "#D7E39A"
+   },
+   "image": "/images/products/matcha.webp",
+   "imageSmall": "/images/products/matcha-sm.webp",
+   "spinFrames": 0,
+   "status": "catalogue"
+  },
+  {
+   "id": "noisette-blanche",
+   "family": "nappages",
+   "name": "Noisette blanche (façon Bueno)",
+   "tagline": "Douce et fondante",
+   "line": "La douceur lactée de la noisette, en nappage.",
+   "group": "gourmandes",
+   "colors": {
+    "bg": "#E9CFA4",
+    "deep": "#8A6232",
+    "ink": "#24100A",
+    "accent": "#FFF6E5"
+   },
+   "image": "/images/products/noisette-blanche.webp",
+   "imageSmall": "/images/products/noisette-blanche-sm.webp",
+   "spinFrames": 0,
+   "status": "catalogue"
+  },
+  {
+   "id": "speculoos",
+   "family": "nappages",
+   "name": "Spéculoos",
+   "tagline": "Croustillant et épicé",
+   "line": "Les épices du biscuit, en coulis.",
+   "group": "gourmandes",
+   "colors": {
+    "bg": "#8F5530",
+    "deep": "#3F200C",
+    "ink": "#FFF3DD",
+    "accent": "#F0C79A"
+   },
+   "image": "/images/products/speculoos.webp",
+   "imageSmall": "/images/products/speculoos-sm.webp",
+   "spinFrames": 0,
+   "status": "catalogue"
+  },
+  {
+   "id": "pop-corn",
+   "family": "nappages",
+   "name": "Pop-corn",
+   "tagline": "Caramélisé et gourmand",
+   "line": "Le parfum du cinéma, sur un dessert.",
+   "group": "gourmandes",
+   "colors": {
+    "bg": "#E2B06A",
+    "deep": "#8A5418",
+    "ink": "#24100A",
+    "accent": "#FFF0CF"
+   },
+   "image": "/images/products/pop-corn.webp",
+   "imageSmall": "/images/products/pop-corn-sm.webp",
+   "spinFrames": 8,
+   "status": "catalogue"
+  },
+  {
+   "id": "passion",
+   "family": "nappages",
+   "name": "Passion",
+   "tagline": "Exotique et acidulé",
+   "line": "L’acidité qui réveille une coupe glacée.",
+   "group": "fruitees",
+   "colors": {
+    "bg": "#F4A51C",
+    "deep": "#5B2A5E",
+    "ink": "#24100A",
+    "accent": "#FFE3A1"
+   },
+   "image": "/images/products/passion.webp",
+   "imageSmall": "/images/products/passion-sm.webp",
+   "spinFrames": 0,
+   "status": "a-confirmer",
+   "note": "Visuel transmis par Sweetoria. Disponibilité et conditionnements à confirmer."
+  },
+  {
+   "id": "vanille-bourbon",
+   "family": "nappages",
+   "name": "Vanille Bourbon",
+   "tagline": "Intense et parfumée",
+   "line": "La vanille, simplement, et bien parfumée.",
+   "group": "gourmandes",
+   "colors": {
+    "bg": "#F3E3B8",
+    "deep": "#8A6A2A",
+    "ink": "#24100A",
+    "accent": "#FFFDF5"
+   },
+   "image": "/images/products/vanille-bourbon.webp",
+   "imageSmall": "/images/products/vanille-bourbon-sm.webp",
+   "spinFrames": 8,
+   "status": "a-confirmer",
+   "note": "Visuel transmis par Sweetoria. Disponibilité et conditionnements à confirmer."
+  },
+  {
+   "id": "fourrage-caramel-au-beurre-sale",
+   "family": "fourrages",
+   "name": "Fourrage caramel au beurre salé",
+   "group": "gourmandes",
+   "colors": {
+    "bg": "#B8743A",
+    "deep": "#B8743A",
+    "ink": "#24100A",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/fourrage-bol.webp",
+   "imageSmall": "/images/ingredients/fourrage-bol.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue",
+   "spec": "Thermostable, adapté à la cuisson"
+  },
+  {
+   "id": "fourrage-chocolat-noisette",
+   "family": "fourrages",
+   "name": "Fourrage chocolat-noisette",
+   "group": "chocolatees",
+   "colors": {
+    "bg": "#7A3F2C",
+    "deep": "#7A3F2C",
+    "ink": "#FFF3DD",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/fourrage-bol.webp",
+   "imageSmall": "/images/ingredients/fourrage-bol.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue",
+   "spec": "Thermostable, adapté à la cuisson"
+  },
+  {
+   "id": "fourrage-chocolat-blanc",
+   "family": "fourrages",
+   "name": "Fourrage chocolat blanc",
+   "group": "chocolatees",
+   "colors": {
+    "bg": "#F1E6D2",
+    "deep": "#F1E6D2",
+    "ink": "#24100A",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/fourrage-bol.webp",
+   "imageSmall": "/images/ingredients/fourrage-bol.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue",
+   "spec": "Thermostable, adapté à la cuisson"
+  },
+  {
+   "id": "fourrage-pistache",
+   "family": "fourrages",
+   "name": "Fourrage pistache",
+   "group": "fruits-secs",
+   "colors": {
+    "bg": "#8A9445",
+    "deep": "#8A9445",
+    "ink": "#24100A",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/fourrage-bol.webp",
+   "imageSmall": "/images/ingredients/fourrage-bol.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue",
+   "spec": "Thermostable, adapté à la cuisson"
+  },
+  {
+   "id": "fourrage-speculoos",
+   "family": "fourrages",
+   "name": "Fourrage spéculoos",
+   "group": "gourmandes",
+   "colors": {
+    "bg": "#8F5530",
+    "deep": "#8F5530",
+    "ink": "#FFF3DD",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/fourrage-bol.webp",
+   "imageSmall": "/images/ingredients/fourrage-bol.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue",
+   "spec": "Thermostable, adapté à la cuisson"
+  },
+  {
+   "id": "fourrage-chocolat",
+   "family": "fourrages",
+   "name": "Fourrage chocolat",
+   "group": "chocolatees",
+   "colors": {
+    "bg": "#3B2017",
+    "deep": "#3B2017",
+    "ink": "#FFF3DD",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/fourrage-bol.webp",
+   "imageSmall": "/images/ingredients/fourrage-bol.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue",
+   "spec": "Thermostable, adapté à la cuisson"
+  },
+  {
+   "id": "fourrage-noisette-blanche-facon-bueno",
+   "family": "fourrages",
+   "name": "Fourrage noisette blanche (façon Bueno)",
+   "group": "gourmandes",
+   "colors": {
+    "bg": "#E9CFA4",
+    "deep": "#E9CFA4",
+    "ink": "#24100A",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/fourrage-bol.webp",
+   "imageSmall": "/images/ingredients/fourrage-bol.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue",
+   "spec": "Thermostable, adapté à la cuisson"
+  },
+  {
+   "id": "fourrage-matcha",
+   "family": "fourrages",
+   "name": "Fourrage matcha",
+   "group": "autres",
+   "colors": {
+    "bg": "#5E6B1E",
+    "deep": "#5E6B1E",
+    "ink": "#FFF3DD",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/fourrage-bol.webp",
+   "imageSmall": "/images/ingredients/fourrage-bol.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue",
+   "spec": "Thermostable, adapté à la cuisson"
+  },
+  {
+   "id": "eclats-caramel-beurre-sale",
+   "family": "toppings",
+   "name": "Éclats de caramel au beurre salé",
+   "group": "gourmandes",
+   "colors": {
+    "bg": "#C58A37",
+    "deep": "#C58A37",
+    "ink": "#24100A",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/toppings.webp",
+   "imageSmall": "/images/ingredients/toppings.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue",
+   "spec": "Granulométrie 2 à 4 mm"
+  },
+  {
+   "id": "eclats-pistache",
+   "family": "toppings",
+   "name": "Éclats de pistache",
+   "group": "fruits-secs",
+   "colors": {
+    "bg": "#8A9445",
+    "deep": "#8A9445",
+    "ink": "#24100A",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/toppings.webp",
+   "imageSmall": "/images/ingredients/toppings.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue",
+   "spec": "Granulométrie 2 à 4 mm"
+  },
+  {
+   "id": "eclats-noisettes-grillees",
+   "family": "toppings",
+   "name": "Éclats de noisettes grillées",
+   "group": "fruits-secs",
+   "colors": {
+    "bg": "#B98A55",
+    "deep": "#B98A55",
+    "ink": "#24100A",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/toppings.webp",
+   "imageSmall": "/images/ingredients/toppings.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue",
+   "spec": "Granulométrie 2 à 4 mm"
+  },
+  {
+   "id": "farine-pistache",
+   "family": "fruits-secs",
+   "name": "Farine de pistache",
+   "group": "fruits-secs",
+   "colors": {
+    "bg": "#A9B05A",
+    "deep": "#A9B05A",
+    "ink": "#24100A",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/fruits-secs.webp",
+   "imageSmall": "/images/ingredients/fruits-secs.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue"
+  },
+  {
+   "id": "amandes-grillees",
+   "family": "fruits-secs",
+   "name": "Amandes grillées entières décortiquées",
+   "group": "fruits-secs",
+   "colors": {
+    "bg": "#C08A5A",
+    "deep": "#C08A5A",
+    "ink": "#24100A",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/fruits-secs.webp",
+   "imageSmall": "/images/ingredients/fruits-secs.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue"
+  },
+  {
+   "id": "pistaches-entieres",
+   "family": "fruits-secs",
+   "name": "Pistaches entières",
+   "group": "fruits-secs",
+   "colors": {
+    "bg": "#8A9445",
+    "deep": "#8A9445",
+    "ink": "#24100A",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/fruits-secs.webp",
+   "imageSmall": "/images/ingredients/fruits-secs.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue"
+  },
+  {
+   "id": "noisettes-grillees",
+   "family": "fruits-secs",
+   "name": "Noisettes grillées entières",
+   "group": "fruits-secs",
+   "colors": {
+    "bg": "#A8703E",
+    "deep": "#A8703E",
+    "ink": "#24100A",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/fruits-secs.webp",
+   "imageSmall": "/images/ingredients/fruits-secs.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue"
+  },
+  {
+   "id": "pate-pistache-salee",
+   "family": "pates",
+   "name": "Pâte 100 % pistache salée",
+   "group": "fruits-secs",
+   "colors": {
+    "bg": "#8A9445",
+    "deep": "#8A9445",
+    "ink": "#24100A",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/pates.webp",
+   "imageSmall": "/images/ingredients/pates.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue"
+  },
+  {
+   "id": "pate-pistache-non-salee",
+   "family": "pates",
+   "name": "Pâte 100 % pistache non salée",
+   "group": "fruits-secs",
+   "colors": {
+    "bg": "#9AA453",
+    "deep": "#9AA453",
+    "ink": "#24100A",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/pates.webp",
+   "imageSmall": "/images/ingredients/pates.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue"
+  },
+  {
+   "id": "pate-noisette",
+   "family": "pates",
+   "name": "Pâte 100 % noisette",
+   "group": "fruits-secs",
+   "colors": {
+    "bg": "#B07A45",
+    "deep": "#B07A45",
+    "ink": "#24100A",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/pates.webp",
+   "imageSmall": "/images/ingredients/pates.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue"
+  },
+  {
+   "id": "batons-chocolat",
+   "family": "chocolat",
+   "name": "Bâtons de chocolat 40 % de cacao",
+   "group": "chocolatees",
+   "colors": {
+    "bg": "#3B2017",
+    "deep": "#3B2017",
+    "ink": "#FFF3DD",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/batons.webp",
+   "imageSmall": "/images/ingredients/batons.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue",
+   "spec": "40 % de cacao",
+   "formats": [
+    "Carton 1,5 kg"
+   ]
+  },
+  {
+   "id": "pepites-chocolat",
+   "family": "chocolat",
+   "name": "Pépites de chocolat",
+   "group": "chocolatees",
+   "colors": {
+    "bg": "#4A2618",
+    "deep": "#4A2618",
+    "ink": "#FFF3DD",
+    "accent": "#FFF3DD"
+   },
+   "image": "/images/ingredients/pepites.webp",
+   "imageSmall": "/images/ingredients/pepites.webp",
+   "imageKind": "famille",
+   "spinFrames": 0,
+   "status": "catalogue",
+   "spec": "40 %, 46 % ou 54 % de cacao, origine Ghana",
+   "formats": [
+    "Sachet 5 kg"
+   ]
+  }
+ ]
+}

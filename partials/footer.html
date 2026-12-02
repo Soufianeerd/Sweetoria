@@ -1,0 +1,83 @@
+<footer class="site-footer" data-drip="41" data-drip-color="var(--footer-drip, var(--beurre))">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/images/brand/logo.webp" alt="Sweetoria" width="434" height="209" loading="lazy">
+        <p>Nappages, fourrages, toppings et ingrédients pour les professionnels de la restauration et de la pâtisserie.</p>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <address>
+          <span>Sweetoria, SSC Solutions</span>
+          <span>Rue du Château d’eau</span>
+          <span>54200 Toul, France</span>
+          <span class="copy-line"><a href="mailto:contact@mysweetoria.com">contact@mysweetoria.com</a>
+          <button class="copy-btn" type="button" data-copy="contact@mysweetoria.com">Copier</button></span>
+        </address>
+      </div>
+      <div>
+        <h2>Raccourcis</h2>
+        <ul>
+          <li><a href="/saveurs.html">Nos saveurs</a></li>
+          <li><a href="/#gammes">Nos gammes</a></li>
+          <li><a href="/lab.html">Sweetoria Lab</a></li>
+          <li><a href="/lab.html#calculateur">Calculateur de consommation</a></li>
+          <li><a href="/pros.html">Offre professionnelle</a></li>
+          <li><a href="/documents/catalogue-sweetoria.pdf" download>Télécharger le catalogue (PDF)</a></li>
+          <li><a href="/pros.html#mentions">Informations légales</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>© 2026 Sweetoria, SSC Solutions. Tarifs communiqués sur demande.</p>
+      <p>Page mise à jour le <time data-updated datetime="2026-12-02">2 décembre 2026</time></p>
+    </div>
+  </div>
+</footer>
+
+<div class="float-dock">
+  <button class="float-btn float-btn--top" type="button" hidden aria-label="Revenir en haut de la page">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+  <a class="float-btn" href="mailto:contact@mysweetoria.com" data-quote aria-label="Écrire à Sweetoria pour demander les tarifs">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+    <span class="label">Tarifs pros</span>
+  </a>
+</div>
+
+<dialog class="drawer" id="selection-drawer" aria-labelledby="sel-title">
+  <div class="drawer-inner">
+    <div class="drawer-head">
+      <h2 id="sel-title">Ma sélection</h2>
+      <button class="icon-btn" type="button" data-close aria-label="Fermer ma sélection">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <div class="empty-state">
+        <p>Votre sélection est vide.</p>
+        <p style="font-size:1rem">Ajoutez des références depuis l’explorateur pour préparer une demande de tarifs.</p>
+        <a class="btn" href="/saveurs.html">Explorer les saveurs</a>
+      </div>
+      <ul class="sel-list"></ul>
+    </div>
+    <div class="drawer-foot" hidden>
+      <a class="btn" data-send href="mailto:contact@mysweetoria.com">Envoyer ma sélection par e-mail</a>
+      <div class="btn-row" style="justify-content:space-between">
+        <button class="link-btn" type="button" data-copy-selection>Copier la liste</button>
+        <button class="link-btn" type="button" data-clear>Vider la sélection</button>
+      </div>
+      <p>Ceci n’est pas une commande : votre logiciel de messagerie s’ouvre avec la liste, vous l’envoyez si vous le souhaitez. La sélection reste enregistrée dans ce navigateur.</p>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="sheet" id="product-sheet" aria-labelledby="sheet-title">
+  <button class="icon-btn sheet-close" type="button" data-close aria-label="Fermer la fiche">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <div class="sheet-grid">
+    <div class="sheet-media"></div>
+    <div class="sheet-body"></div>
+  </div>
+</dialog>

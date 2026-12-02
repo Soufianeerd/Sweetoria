@@ -1,0 +1,53 @@
+/* Sweetoria — design tokens. Voir DESIGN.md pour l'intention de chaque valeur. */
+:root {
+  /* Couleurs de marque, relevées sur le logo et les étiquettes */
+  --ganache: #2a140d;      /* encre principale, brun du logo */
+  --ganache-2: #3b2017;    /* chocolat profond */
+  --beurre: #ffefd2;       /* fond neutre, crème des étiquettes */
+  --beurre-2: #fbe2b6;     /* fond neutre appuyé */
+  --caramel: #c58a37;      /* or du liseré d'étiquette */
+  --caramel-deep: #8a5418;
+  --framboise: #b52646;
+  --pistache: #829342;
+  --blanc: #fffdf8;
+
+  /* Couleur de l'univers actif (pilotée par JS selon la saveur) */
+  --flavor-bg: var(--caramel);
+  --flavor-deep: var(--ganache);
+  --flavor-ink: var(--ganache);
+  --flavor-accent: var(--beurre);
+
+  /* Typographie */
+  --font-display: "Fraunces Variable", "Fraunces", Georgia, serif;
+  --font-text: "Manrope Variable", "Manrope", system-ui, sans-serif;
+  --display-axes: "SOFT" 100, "WONK" 1, "opsz" 144;
+
+  --step--1: clamp(0.88rem, 0.85rem + 0.15vw, 0.95rem);
+  --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+  --step-1: clamp(1.2rem, 1.1rem + 0.5vw, 1.45rem);
+  --step-2: clamp(1.5rem, 1.3rem + 1vw, 2.1rem);
+  --step-3: clamp(2rem, 1.6rem + 2vw, 3.2rem);
+  --step-4: clamp(2.6rem, 1.8rem + 4vw, 5.2rem);
+  --step-5: clamp(3.2rem, 1.6rem + 8vw, 9.5rem);
+
+  /* Espacements */
+  --space-xs: 0.5rem;
+  --space-s: 1rem;
+  --space-m: 1.5rem;
+  --space-l: clamp(2rem, 1.5rem + 2vw, 3rem);
+  --space-xl: clamp(3rem, 2rem + 4vw, 6rem);
+  --space-2xl: clamp(4.5rem, 3rem + 7vw, 10rem);
+  --gutter: clamp(1.1rem, 0.6rem + 2.5vw, 3rem);
+  --max: 1320px;
+
+  /* Formes : la goutte est la signature, le reste reste sobre */
+  --radius-pill: 999px;
+  --radius-s: 10px;
+  --radius-m: 22px;
+  --radius-blob: 46% 54% 42% 58% / 58% 44% 56% 42%;
+
+  --shadow-bottle: 0 40px 40px -24px rgb(42 20 13 / 0.45);
+  --ease-sauce: cubic-bezier(0.2, 0.9, 0.25, 1.15);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --header-h: 76px;
+}

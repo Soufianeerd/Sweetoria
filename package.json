@@ -1,0 +1,19 @@
+{
+  "name": "sweetoria",
+  "version": "1.0.0",
+  "description": "Site vitrine Sweetoria : maquette front-end immersive (Vite, GSAP).",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "test": "python3 tests/test_site.py all"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1"
+  },
+  "private": true,
+  "type": "module"
+}

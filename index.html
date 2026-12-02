@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <!-- @include head -->
+  <title>Sweetoria : nappages, fourrages et toppings pour les professionnels</title>
+  <meta name="description" content="Sweetoria propose nappages, fourrages thermostables, toppings, fruits secs et chocolat aux restaurants, pâtissiers, glaciers, crêperies et coffee shops. Formats flacons et seaux, étiquettes personnalisées.">
+  <meta property="og:title" content="Sweetoria : la gourmandise n’a plus de limites">
+  <meta property="og:description" content="Nappages, fourrages, toppings et ingrédients pour les professionnels de la restauration et de la pâtisserie.">
+  <link rel="preload" as="image" href="/images/products/chocolat-sm.webp" type="image/webp">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"Sweetoria","legalName":"SSC Solutions","email":"contact@mysweetoria.com","logo":"/images/brand/logo.png","address":{"@type":"PostalAddress","streetAddress":"Rue du Château d’eau","postalCode":"54200","addressLocality":"Toul","addressCountry":"FR"}}
+  </script>
+  <script type="module" src="/src/scripts/main.js"></script>
+</head>
+<body data-page="home" style="--footer-drip:#b52646">
+  <!-- @include header -->
+  <main id="main" tabindex="-1">
+
+    <section class="hero" data-drip="3" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title"><span class="line"><span>La gourmandise</span></span> <span class="line"><span>n’a plus</span></span> <span class="line"><span>de limites.</span></span></h1>
+          <p class="lede">Des saveurs qui transforment chacune de vos créations.</p>
+          <div class="btn-row">
+            <a class="btn" href="#saveurs">Explorer les saveurs</a>
+            <a class="btn btn--ghost" href="#gammes">Découvrir nos gammes</a>
+          </div>
+        </div>
+        <div class="hero-bottles" aria-label="Flacons Sweetoria fraise, caramel, chocolat, pistache et mangue" role="img">
+          <div class="hero-blob"></div>
+          <div class="hero-bottle"><img src="/images/products/fraise-sm.webp" alt="" width="272" height="640" fetchpriority="high"></div>
+          <div class="hero-bottle"><img src="/images/products/caramel-sm.webp" alt="" width="272" height="640" fetchpriority="high"></div>
+          <div class="hero-bottle"><img src="/images/products/chocolat-sm.webp" alt="" width="272" height="640" fetchpriority="high"></div>
+          <div class="hero-bottle"><img src="/images/products/pistache-sm.webp" alt="" width="272" height="640" fetchpriority="high"></div>
+          <div class="hero-bottle"><img src="/images/products/mangue-sm.webp" alt="" width="272" height="640" fetchpriority="high"></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#saveurs">La parade des saveurs<span></span></a>
+    </section>
+
+    <section class="parade" id="saveurs" data-drip="17" data-drip-color="var(--caramel)" aria-labelledby="parade-title">
+      <div class="wrap parade-intro">
+        <h2 id="parade-title" class="reveal">La parade des saveurs</h2>
+        <p class="lede reveal">Dix nappages défilent au rythme de votre scroll. Caramel, fruits, chocolat, matcha : chacun a sa couleur, son caractère et son flacon.</p>
+      </div>
+      <div class="parade-track">
+        <div class="parade-stage">
+          <ol class="parade-list"></ol>
+          <ol class="parade-dots" aria-label="Saveurs de la parade"></ol>
+          <a class="btn btn--small btn--cream parade-skip" href="#gammes">Passer la parade</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section families drip-reveal" id="gammes" data-drip="29" data-drip-color="#F4A51C" aria-labelledby="gammes-title">
+      <div class="wrap">
+        <div class="section-head section-head--split">
+          <h2 id="gammes-title" class="reveal">Six gammes pour toute la carte</h2>
+          <p class="lede reveal">Du flacon souple posé près du bilig au seau de 20 kg en laboratoire, chaque gamme a ses formats et ses usages.</p>
+        </div>
+        <div class="family-list"></div>
+      </div>
+    </section>
+
+    <section class="section inspirations drip-reveal" id="inspiration" data-drip="53" data-drip-color="var(--beurre)" aria-labelledby="insp-title">
+      <div class="wrap">
+        <div class="section-head section-head--split">
+          <h2 id="insp-title" class="reveal">Inspirations gourmandes</h2>
+          <p class="lede reveal">Huit idées de service pour imaginer les nappages sur votre carte. Choisissez-en une et recomposez-la à votre façon dans le Lab.</p>
+        </div>
+        <div class="insp-grid"></div>
+        <p class="disclaimer">Illustrations de suggestions d’utilisation, non contractuelles.</p>
+      </div>
+    </section>
+
+    <section class="section lab-teaser drip-reveal" data-drip="61" data-drip-color="var(--beurre-2)" aria-labelledby="lab-title">
+      <div class="wrap lab-teaser-grid">
+        <div>
+          <h2 id="lab-title" class="reveal">Composez votre dessert</h2>
+          <p class="lede reveal">Une base, un nappage, un topping : le Sweetoria Lab assemble votre création en trois choix et vous montre les produits utilisés.</p>
+          <div class="btn-row reveal">
+            <a class="btn" href="/lab.html">Ouvrir le Sweetoria Lab</a>
+            <a class="btn btn--ghost" href="/lab.html#calculateur">Estimer ma consommation</a>
+          </div>
+        </div>
+        <div class="lab-teaser-art reveal" id="lab-teaser-art"></div>
+      </div>
+    </section>
+
+    <section class="section pro-band drip-reveal" data-drip="77" data-drip-color="var(--pistache)" aria-labelledby="pro-title">
+      <div class="wrap">
+        <h2 id="pro-title" class="reveal">Votre créativité. Notre savoir-faire.</h2>
+        <p class="lede reveal">Étiquettes à votre marque, flacons souples et seaux, panachage des références : parlons de votre carte.</p>
+        <div class="btn-row reveal">
+          <a class="btn" data-quote href="mailto:contact@mysweetoria.com">Demander nos tarifs professionnels</a>
+          <a class="btn btn--ghost" href="/pros.html">Voir l’offre professionnelle</a>
+        </div>
+        <div class="pro-band-bottles" aria-hidden="true">
+          <img src="/images/products/framboise-sm.webp" alt="" width="272" height="640" loading="lazy">
+          <img src="/images/products/noisette-blanche-sm.webp" alt="" width="272" height="640" loading="lazy">
+          <img src="/images/products/speculoos-sm.webp" alt="" width="272" height="640" loading="lazy">
+          <img src="/images/products/vanille-bourbon-sm.webp" alt="" width="272" height="640" loading="lazy">
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- @include footer -->
+</body>
+</html>

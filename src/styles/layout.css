@@ -1,0 +1,29 @@
+.wrap { width: min(100% - 2 * var(--gutter), var(--max)); margin-inline: auto; }
+.section { position: relative; padding-block: var(--space-2xl); }
+.section--tight { padding-block: var(--space-xl); }
+
+/* Fonds d'univers */
+.field-beurre { background: var(--beurre); }
+.field-beurre-2 { background: var(--beurre-2); }
+.field-ganache { background: var(--ganache); color: var(--beurre); }
+.field-caramel { background: var(--caramel); }
+.field-flavor { background: var(--flavor-bg); color: var(--flavor-ink); transition: background-color 0.6s var(--ease-out), color 0.6s; }
+
+/* Goutte de nappage entre deux sections (générée en JS, voir drips.js) */
+.drip {
+  position: absolute; left: 0; right: 0; top: -1px; width: 100%; height: clamp(54px, 7vw, 110px);
+  pointer-events: none; z-index: 2;
+}
+.drip path { fill: var(--drip, var(--ganache)); }
+
+.lede { font-size: var(--step-1); line-height: 1.5; max-width: 38ch; }
+.measure { max-width: 62ch; }
+
+.section-head { display: grid; gap: var(--space-m); margin-bottom: var(--space-xl); }
+.section-head h2 { font-size: var(--step-4); max-width: 16ch; }
+.section-head--split { grid-template-columns: 1fr; align-items: end; }
+@media (min-width: 900px) { .section-head--split { grid-template-columns: 1.2fr 1fr; } }
+
+.page-hero { padding-top: calc(var(--header-h) + var(--space-xl)); padding-bottom: var(--space-xl); position: relative; }
+.page-hero h1 { font-size: var(--step-5); max-width: 12ch; }
+.page-hero .lede { margin-top: var(--space-m); }
