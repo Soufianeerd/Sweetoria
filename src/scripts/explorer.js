@@ -14,6 +14,7 @@ function visible() {
   });
 }
 
+// IMAGE : grand flacon de l’explorateur et vignettes : champs image / imageSmall de products.json (voir GUIDE.md)
 function renderStage(animate = true) {
   const p = byId(state.id);
   const fam = familyOf(p);

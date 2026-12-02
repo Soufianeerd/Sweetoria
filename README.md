@@ -29,4 +29,4 @@ Ajouter une entrée dans `src/data/products.json` (identifiant, gamme, couleurs,
 
 ## Documentation
 
-`AGENTS.md` (règles pour les agents), `DESIGN.md` (système graphique), `ARCHITECTURE.md`, `CONTENT.md` (sources et règles éditoriales), `ASSETS.md` (visuels), `SKILLS.md` (skills retenus), `TESTING.md` (tests et mesures).
+`GUIDE.md` (guide pratique pour modifier le site soi-même), `AGENTS.md` (règles pour les agents), `DESIGN.md` (système graphique), `ARCHITECTURE.md`, `CONTENT.md` (sources et règles éditoriales), `ASSETS.md` (visuels), `SKILLS.md` (skills retenus), `TESTING.md` (tests et mesures).

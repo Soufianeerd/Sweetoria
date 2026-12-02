@@ -9,6 +9,7 @@ const PARADE = recipes.filter((r) => r.parade).sort((a, b) => a.parade - b.parad
 const short = (p) => p.name.replace(' (façon Bueno)', '').replace(' au sel de Guérande', '');
 
 /* ---------- Parade : flacon + dessert, avec roulette sur grand écran ---------- */
+// IMAGE : parade : flacon = products.json (image/imageSmall), dessert = recipes.json (image) (voir GUIDE.md)
 function renderParade() {
   const list = document.querySelector('.parade-list');
   const items = PARADE.map((r) => ({ r, p: byId(r.sauce) }));
@@ -93,6 +94,7 @@ function stageParade(items) {
 }
 
 /* ---------- Gammes ---------- */
+// IMAGE : bloc des 6 gammes : 3 flacons pour les nappages, sinon le champ image de categories.json (voir GUIDE.md)
 function renderFamilies() {
   const host = document.querySelector('.family-list');
   host.innerHTML = families.map((f) => {
@@ -111,6 +113,7 @@ function renderFamilies() {
 }
 
 /* ---------- Inspirations (photos) ---------- */
+// IMAGE : cartes d’inspiration : une photo par recette de recipes.json (voir GUIDE.md)
 function renderInspirations() {
   const host = document.querySelector('.insp-grid');
   host.innerHTML = recipes.map((r) => {

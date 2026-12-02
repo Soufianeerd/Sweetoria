@@ -15,6 +15,7 @@ const STEPS = [
   { title: 'Votre création', text: 'Voici votre composition. Vous pouvez la refaire autant de fois que vous voulez.' },
 ];
 
+// IMAGE : vignettes du Lab : flacons = imageSmall de products.json ; bases et résultat = dessins de illustrations.js (voir GUIDE.md)
 function options() {
   if (state.step === 0) {
     return LAB_BASES.map((b) => `<button type="button" class="option" data-base="${b}" aria-pressed="${state.base === b}">

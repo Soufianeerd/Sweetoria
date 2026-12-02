@@ -8,6 +8,7 @@ export const updated = catalog.updated;
 export const families = categories.families;
 export const groups = categories.groups;
 export const recipes = recipeData.recipes;
+// IMAGE : chemin des photos de desserts : public/images/desserts/<image>.webp et <image>-sm.webp (voir GUIDE.md)
 export const dessertSrc = (r, small = false) => `/images/desserts/${r.image}${small ? '-sm' : ''}.webp`;
 
 export const byId = (id) => products.find((p) => p.id === id);

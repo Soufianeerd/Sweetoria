@@ -2,6 +2,7 @@
 import { byId, familyOf, formatsOf, applyFlavor } from './data.js';
 import { reducedMotion } from './ui.js';
 
+// IMAGE : vue 360° : public/images/spin/<id>-0.webp à <id>-7.webp + spinFrames: 8 dans products.json (voir GUIDE.md)
 export function spinViewer(p, { autoplay = true } = {}) {
   const wrap = document.createElement('div');
   wrap.className = 'spin';
