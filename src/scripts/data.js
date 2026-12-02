@@ -1,11 +1,14 @@
 // Source unique du catalogue : src/data/*.json. Ajouter une référence = ajouter une entrée JSON.
 import catalog from '../data/products.json';
 import categories from '../data/categories.json';
+import recipeData from '../data/recipes.json';
 
 export const products = catalog.products;
 export const updated = catalog.updated;
 export const families = categories.families;
 export const groups = categories.groups;
+export const recipes = recipeData.recipes;
+export const dessertSrc = (r, small = false) => `/images/desserts/${r.image}${small ? '-sm' : ''}.webp`;
 
 export const byId = (id) => products.find((p) => p.id === id);
 export const familyOf = (p) => families.find((f) => f.id === p.family);

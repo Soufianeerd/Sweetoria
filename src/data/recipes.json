@@ -1,0 +1,88 @@
+{
+ "note": "Suggestions d'utilisation illustrées par les photos transmises par Sweetoria (non contractuelles).",
+ "recipes": [
+  {
+   "id": "tartelette-pistache",
+   "title": "Pâtisseries",
+   "text": "Tartelette crème, nappage pistache et éclats de pistache.",
+   "image": "tartelette-pistache",
+   "sauce": "pistache",
+   "topping": "eclats-pistache",
+   "parade": 1
+  },
+  {
+   "id": "pancakes-caramel",
+   "title": "Pancakes",
+   "text": "Pancakes nappés de caramel, éclats de caramel au beurre salé.",
+   "image": "pancakes-caramel",
+   "sauce": "caramel",
+   "topping": "eclats-caramel-beurre-sale",
+   "base": "pancakes",
+   "parade": 2,
+   "card": "#F3C784"
+  },
+  {
+   "id": "crepe-chocolat-noisette",
+   "title": "Crêpes",
+   "text": "Chocolat-noisette et éclats de noisettes grillées.",
+   "image": "crepe-chocolat-noisette",
+   "sauce": "chocolat-noisette",
+   "topping": "eclats-noisettes-grillees",
+   "base": "crepe",
+   "parade": 3
+  },
+  {
+   "id": "glace-framboise",
+   "title": "Glaces",
+   "text": "Un trait de framboise sur trois boules.",
+   "image": "glace-framboise",
+   "sauce": "framboise",
+   "base": "glace",
+   "parade": 4
+  },
+  {
+   "id": "cheesecake-mangue",
+   "title": "Desserts à l’assiette",
+   "text": "Une virgule de mangue pour dresser l’assiette.",
+   "image": "cheesecake-mangue",
+   "sauce": "mangue",
+   "parade": 5
+  },
+  {
+   "id": "donut-matcha",
+   "title": "Donuts",
+   "text": "Glaçage matcha et éclats de pistache.",
+   "image": "donut-matcha",
+   "sauce": "matcha",
+   "topping": "eclats-pistache",
+   "base": "donut",
+   "parade": 6
+  },
+  {
+   "id": "bubble-waffle-speculoos",
+   "title": "Bubble waffles",
+   "text": "Chantilly, nappage spéculoos et biscuit concassé.",
+   "image": "bubble-waffle-speculoos",
+   "sauce": "speculoos",
+   "parade": 7
+  },
+  {
+   "id": "gaufre-caramel-beurre-sale",
+   "title": "Gaufres",
+   "text": "Caramel au beurre salé, éclats de caramel et fleur de sel.",
+   "image": "gaufre-caramel-beurre-sale",
+   "sauce": "caramel-beurre-sale",
+   "topping": "eclats-caramel-beurre-sale",
+   "base": "gaufre"
+  },
+  {
+   "id": "latte-caramel",
+   "title": "Boissons gourmandes",
+   "text": "Latte glacé, chantilly et filet de caramel.",
+   "image": "latte-caramel",
+   "sauce": "caramel",
+   "topping": "eclats-caramel-beurre-sale",
+   "card": "#E6BC8C"
+  }
+ ]
+}
