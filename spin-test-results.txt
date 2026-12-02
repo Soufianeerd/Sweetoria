@@ -1,0 +1,1 @@
+Chromium: 495 checks passed across 9 viewport widths, using isolated in-memory loading. HTTP/Lighthouse/Firefox/WebKit not verified.
